@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tetapan - Pusat Guru</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .admin-wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
+  .gate-card {
+    max-width: 380px;
+    margin: 96px auto 0;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 32px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+  }
+  .gate-card h1 { font-size: 20px; margin-bottom: 8px; }
+  .gate-card p { color: var(--text-secondary); font-size: 14px; margin-bottom: 20px; }
+  .gate-card input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: var(--radius-input);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 12px;
+  }
+  .gate-card input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .gate-card .btn { width: 100%; justify-content: center; }
+  .gate-error { color: #E0575B; font-size: 13px; margin-top: 10px; min-height: 16px; }
+
+  .admin-section { margin-bottom: 48px; }
+  .admin-section h2 { font-size: 20px; margin-bottom: 8px; }
+  .admin-section p.hint { color: var(--text-secondary); font-size: 14.5px; margin-bottom: 20px; }
+  .action-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    background: var(--bg-elevated);
+    box-shadow: var(--shadow-card);
+    padding: 24px;
+  }
+  .action-card-icon {
+    width: 48px; height: 48px; flex-shrink: 0;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+  }
+  .action-card-body { flex: 1; min-width: 200px; }
+  .action-card-body h3 { font-size: 16px; font-weight: 600; margin-bottom: 4px; font-family: var(--font-body); }
+  .action-card-body p { margin: 0; color: var(--text-secondary); font-size: 13.5px; }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="5" r="2"></circle>
+        <circle cx="5" cy="19" r="2"></circle>
+        <circle cx="19" cy="19" r="2"></circle>
+        <path d="M12 7v6M12 13l-6 4M12 13l6 4"></path>
+      </svg>
+      Pusat Guru
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Kembali ke Laman Utama</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Tukar tema terang/gelap">
+        <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div id="gate" class="gate-card">
+  <h1>Tetapan Pentadbir</h1>
+  <p>Masukkan kata laluan untuk tambah atau kemas kini kandungan.</p>
+  <form id="gate-form">
+    <input type="password" id="gate-input" placeholder="Kata laluan" autocomplete="off">
+    <button type="submit" class="btn btn-primary">Masuk</button>
+    <p class="gate-error" id="gate-error"></p>
+  </form>
+</div>
+
+<div id="admin-content" class="admin-wrap" style="display:none">
+
+  <div class="admin-section">
+    <h2>Tambah Sistem / Dokumen Baharu</h2>
+    <p class="hint">Borang dibuka dalam tab baharu (Google sekat borang yang ada muat naik fail daripada dibenamkan terus). Untuk dokumen, pilih "Dokumen" pada soalan Jenis - medan muat naik fail akan muncul dan fail terus disimpan ke Google Drive awak.</p>
+    <div class="action-card">
+      <div class="action-card-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><path d="M14 2v6h6"></path><path d="M12 11v6M9 14h6"></path></svg>
+      </div>
+      <div class="action-card-body">
+        <h3>Borang Tambah Sistem / Dokumen</h3>
+        <p>Isi nama, deskripsi, dan pautan atau fail terus dalam borang Google.</p>
+      </div>
+      <a id="form-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+        Buka Borang
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="admin-section">
+    <h2>Edit atau Padam Entri Sedia Ada</h2>
+    <p class="hint">Semua entri disimpan dalam satu Google Sheet. Untuk ubah atau buang entri yang salah, buka Sheet terus dan edit macam biasa (macam Excel).</p>
+    <div class="action-card">
+      <div class="action-card-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M9 21V9"></path></svg>
+      </div>
+      <div class="action-card-body">
+        <h3>Google Sheet (pangkalan data)</h3>
+        <p>Edit atau padam baris terus, macam edit Excel biasa.</p>
+      </div>
+      <a id="sheet-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+        Buka Google Sheet
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<script src="tetapan.js"></script>
+</body>
+</html>

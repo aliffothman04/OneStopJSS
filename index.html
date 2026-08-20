@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pusat Guru - Sistem &amp; Panduan</title>
+<meta name="description" content="Pusat sehenti sistem, dokumen dan panduan rujukan untuk guru JSS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="5" r="2"></circle>
+        <circle cx="5" cy="19" r="2"></circle>
+        <circle cx="19" cy="19" r="2"></circle>
+        <path d="M12 7v6M12 13l-6 4M12 13l6 4"></path>
+      </svg>
+      Pusat Guru
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="#sistem">Sistem</a>
+      <a href="#dokumen">Dokumen</a>
+      <a href="#tentang">Tentang</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn btn-primary" id="add-button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>
+        <span class="add-label">Tambah</span>
+      </button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Tukar tema terang/gelap">
+        <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+        </svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <svg id="menu-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-stage">
+    <div class="float-badges" aria-hidden="true">
+      <span class="float-badge fb-1">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"></rect><path d="M8 2v4M16 2v4M3 10h18"></path></svg>
+      </span>
+      <span class="float-badge fb-2">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><path d="M14 2v6h6"></path></svg>
+      </span>
+      <span class="float-badge fb-3">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+      </span>
+      <span class="float-badge fb-4">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line><circle cx="9" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="9" cy="18" r="2"></circle></svg>
+      </span>
+      <span class="float-badge fb-5">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg>
+      </span>
+    </div>
+
+    <div class="hero-content reveal is-visible">
+      <span class="pill-badge">Portal Rujukan Guru JSS</span>
+      <h1>Satu tempat untuk semua sistem dan panduan guru.</h1>
+      <p class="lead">Akses sistem, dokumen dan panduan rujukan dengan pantas, tanpa perlu cari sana sini.</p>
+      <div class="hero-ctas">
+        <a href="#sistem" class="btn btn-primary">
+          Lihat Sistem &amp; Dokumen
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+        <a href="mailto:nama@sekolah.edu.my" class="btn btn-ghost">Hubungi Saya</a>
+      </div>
+
+      <div class="search-bar">
+        <div class="search-input-wrap">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+          <input type="text" id="search-input" placeholder="Cari sistem atau dokumen...">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="sistem">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Sistem &amp; Aplikasi</h2>
+      <p>Contoh sistem yang telah dibina. Gantikan dengan senarai sistem sebenar awak.</p>
+    </div>
+
+    <div class="bento" id="bento-grid">
+      <a href="#" class="card card--lg reveal" data-search="sistem kehadiran pelajar automatik">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M3 9h18M8 2v4M16 2v4"></path><path d="M8.5 14.5l2 2 4.5-4.5"></path></svg>
+        </div>
+        <div>
+          <h3>Sistem Kehadiran Pelajar</h3>
+          <p>Rekod kehadiran automatik dengan laporan bulanan untuk guru kelas dan pentadbir.</p>
+        </div>
+        <span class="card-link">Buka sistem
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+        </span>
+      </a>
+
+      <a href="#" class="card card--sm reveal" data-search="sistem pengurusan markah peperiksaan">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 14l4-4 3 3 5-6"></path></svg>
+        </div>
+        <h3>Pengurusan Markah</h3>
+        <p>Input dan analisis markah peperiksaan mengikut kelas.</p>
+      </a>
+
+      <a href="#" class="card card--sm reveal" data-search="sistem tempahan bilik peralatan sekolah">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M3 10h18"></path></svg>
+        </div>
+        <h3>Tempahan Bilik &amp; Peralatan</h3>
+        <p>Semak dan tempah kemudahan sekolah secara dalam talian.</p>
+      </a>
+
+      <a href="#" class="card card--sm reveal" data-search="penjana jadual waktu automatik">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>
+        </div>
+        <h3>Penjana Jadual Waktu</h3>
+        <p>Susun jadual waktu kelas secara automatik tanpa pertindihan.</p>
+      </a>
+
+      <a href="#" class="card card--sm reveal" data-search="portal maklum balas ibu bapa">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg>
+        </div>
+        <h3>Portal Maklum Balas</h3>
+        <p>Ibu bapa hantar maklum balas terus kepada guru kelas.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="dokumen">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Dokumen &amp; Panduan Guru</h2>
+      <p>Templat, borang dan panduan rujukan yang dikemas kini secara berkala.</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-tab="semua">Semua</button>
+      <button class="tab" data-tab="pentadbiran">Pentadbiran</button>
+      <button class="tab" data-tab="pengajaran">Pengajaran</button>
+      <button class="tab" data-tab="borang">Borang</button>
+    </div>
+
+    <div class="doc-grid" id="doc-grid">
+      <a href="#" class="doc-card" data-search="panduan pengurusan kelas baharu" data-category="pentadbiran">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><path d="M14 2v6h6"></path></svg>
+        </div>
+        <div>
+          <h4>Panduan Pengurusan Kelas</h4>
+          <p>Rujukan lengkap untuk guru kelas baharu.</p>
+          <span class="doc-tag">Pentadbiran</span>
+        </div>
+      </a>
+
+      <a href="#" class="doc-card" data-search="rancangan pengajaran harian format" data-category="pengajaran">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><path d="M14 2v6h6"></path></svg>
+        </div>
+        <div>
+          <h4>Templat Rancangan Pengajaran Harian</h4>
+          <p>Format standard untuk RPH mengikut mata pelajaran.</p>
+          <span class="doc-tag">Pengajaran</span>
+        </div>
+      </a>
+
+      <a href="#" class="doc-card" data-search="borang permohonan cuti rasmi" data-category="borang">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M8 2v4M16 2v4M3 10h18"></path></svg>
+        </div>
+        <div>
+          <h4>Borang Permohonan Cuti</h4>
+          <p>Borang rasmi untuk permohonan cuti guru.</p>
+          <span class="doc-tag">Borang</span>
+        </div>
+      </a>
+
+      <a href="#" class="doc-card" data-search="garis panduan penilaian pentaksiran sekolah" data-category="pengajaran">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><path d="M14 2v6h6"></path></svg>
+        </div>
+        <div>
+          <h4>Garis Panduan Pentaksiran</h4>
+          <p>Rujukan penilaian dan pentaksiran sekolah rendah.</p>
+          <span class="doc-tag">Pengajaran</span>
+        </div>
+      </a>
+
+      <a href="#" class="doc-card" data-search="senarai semak pendaftaran murid baharu" data-category="pentadbiran">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 6-6"></path><rect x="3" y="4" width="18" height="16" rx="2"></rect></svg>
+        </div>
+        <div>
+          <h4>Senarai Semak Pendaftaran Murid</h4>
+          <p>Dokumen wajib semasa pendaftaran murid baharu.</p>
+          <span class="doc-tag">Pentadbiran</span>
+        </div>
+      </a>
+
+      <a href="#" class="doc-card" data-search="borang aduan disiplin murid" data-category="borang">
+        <div class="doc-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M8 2v4M16 2v4M3 10h18"></path></svg>
+        </div>
+        <div>
+          <h4>Borang Laporan Disiplin</h4>
+          <p>Untuk rekod dan tindakan kes disiplin murid.</p>
+          <span class="doc-tag">Borang</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      Tiada hasil dijumpai. Cuba kata kunci lain.
+    </div>
+  </div>
+</section>
+
+<section class="about" id="tentang">
+  <div class="wrap about-inner reveal">
+    <div class="about-avatar">AF</div>
+    <h2>Tentang saya</h2>
+    <p>Saya seorang guru yang juga membina sistem digital ringkas untuk memudahkan tugas harian guru dan pentadbiran sekolah. Laman ini dibina sebagai satu tempat rujukan supaya rakan guru lain di JSS dapat mengakses sistem dan dokumen penting dengan lebih pantas.</p>
+    <div class="tag-row">
+      <span class="tag-pill">Pembangunan Sistem Sekolah</span>
+      <span class="tag-pill">Automasi Pentadbiran</span>
+      <span class="tag-pill">Sokongan Guru</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <p>&copy; 2026 Pusat Guru. Dibina untuk rakan guru JSS.</p>
+    <div class="footer-links">
+      <a href="mailto:nama@sekolah.edu.my">nama@sekolah.edu.my</a>
+      <a href="#sistem">Sistem</a>
+      <a href="#dokumen">Dokumen</a>
+      <a href="tetapan.html">Tetapan</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
